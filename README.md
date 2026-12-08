@@ -32,6 +32,11 @@ The training dataset and notebook are in `PL/`. The backend loads the serving ar
 
 Keep these files together and preserve the feature order when replacing the model. The saved model uses XGBoost and scikit-learn, which are included in the backend requirements.
 
+## Model Comparison
+<img width="651" height="230" alt="image" src="https://github.com/user-attachments/assets/ab9ced12-685c-4840-af43-3e1c3f04e52a" />
+
+
+
 ## Technology
 
 - **Frontend:** React, TypeScript, Vite, Tailwind CSS, Recharts, Lucide React, Framer Motion.
